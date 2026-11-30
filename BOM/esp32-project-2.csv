@@ -1,0 +1,12 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"RST1";"SW_SPST_B3U-1000P";1;"SW_RESET";;;
+2;"BOOT1";"SW_SPST_B3U-1000P";1;"SW_BOOT";;;
+3;"J1";"USB_C_Receptacle_HRO_TYPE-C-31-M-12";1;"USB_C_Receptacle_USB2.0_16P";;;
+4;"C5,C2";"C_0603_1608Metric";2;"0.1uF";;;
+5;"U1";"SOT-223-3_TabPin2";1;"AP2114H-3.3";;;
+6;"R5";"R_0603_1608Metric";1;"10k";;;
+7;"R4,R3";"R_0603_1608Metric";2;"5.1k";;;
+8;"C6,C3";"C_0805_2012Metric";2;"22uF";;;
+9;"C4";"C_0603_1608Metric";1;"1uF";;;
+10;"C1";"C_0805_2012Metric";1;"10uF";;;
+11;"U2";"ESP32-S3-WROOM-1";1;"ESP32-S3-WROOM-1";;;

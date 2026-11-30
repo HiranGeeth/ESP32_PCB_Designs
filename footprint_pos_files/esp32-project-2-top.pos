@@ -1,0 +1,22 @@
+### Footprint positions - created on 2026-11-30T23:54:32+0530 ###
+### Printed by KiCad version 9.0.3
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val                          Package                                   PosX       PosY       Rot  Side
+BOOT1     SW_BOOT                      SW_SPST_B3U-1000P                     175.6200   -73.6000    0.0000  top
+C1        10uF                         C_0805_2012Metric                     167.6100  -134.3800  180.0000  top
+C2        0.1uF                        C_0603_1608Metric                     145.0900  -116.5600  -90.0000  top
+C3        22uF                         C_0805_2012Metric                     148.9800  -103.5100   90.0000  top
+C4        1uF                          C_0603_1608Metric                     127.1400   -76.1900  180.0000  top
+C5        0.1uF                        C_0603_1608Metric                     157.8400  -103.4150   90.0000  top
+C6        22uF                         C_0805_2012Metric                     153.1900  -103.4800   90.0000  top
+J1        USB_C_Receptacle_USB2.0_16P  USB_C_Receptacle_HRO_TYPE-C-31-M-12   153.6400  -137.6500    0.0000  top
+J2        Conn_01x18                   PinHeader_1x18_P2.54mm_Vertical       128.1300   -86.1600    0.0000  top
+J3        Conn_01x18                   PinHeader_1x18_P2.54mm_Vertical       177.7900   -86.7300    0.0000  top
+R3        5.1k                         R_0603_1608Metric                     157.9300  -127.5950   90.0000  top
+R4        5.1k                         R_0603_1608Metric                     144.9800  -122.2400  -90.0000  top
+R5        10k                          R_0603_1608Metric                     128.6100   -80.2500    0.0000  top
+RST1      SW_RESET                     SW_SPST_B3U-1000P                     152.0000  -113.5900  180.0000  top
+U1        AP2114H-3.3                  SOT-223-3_TabPin2                     164.7800  -123.5100   90.0000  top
+U2        ESP32-S3-WROOM-1             ESP32-S3-WROOM-1                      153.8600   -75.2400    0.0000  top
+## End
