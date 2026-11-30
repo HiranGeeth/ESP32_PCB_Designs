@@ -5,4 +5,6 @@ Every design is electrically and physically validated, follows component datashe
 ![ESP32 PCB View](images/esp32-project-2_1.png)
 
 
-![ESP32 PCB View](images/esp32-project-2_2.png)
+<p align="center">
+  <img src="images/esp32-project-2_2.png" alt="ESP32 PCB View" width="600"/>
+</p>
